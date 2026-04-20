@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "c48db67f-34c8-44e0-bebc-d6b1f2a9dd54",
+    "name": "weCredit-assessment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "23454705",
+    "_collection_link": "https://go.postman.co/collection/23454705-c48db67f-34c8-44e0-bebc-d6b1f2a9dd54?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Upload a file",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "uuid": "f72b153c-a6fd-426d-9aa0-f0f9d3c46277",
+              "src": "/C:/Users/Ajay Khatri/Downloads/Assignment_ Store My Files – Cloud Storage API.pdf"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/files/upload",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "files",
+            "upload"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Requested file",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/files/69e63871ef263f4ada8d2244",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "files",
+            "69e63871ef263f4ada8d2244"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
