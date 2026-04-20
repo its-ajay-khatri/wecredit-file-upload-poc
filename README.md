@@ -146,8 +146,8 @@ GET /api/files/66123abc...
 ### 🔹 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
-cd store-my-files
+git clone https://github.com/its-ajay-khatri/wecredit-file-upload-poc.git
+cd <your folder name>
 ```
 
 ---
@@ -166,11 +166,11 @@ Create a `.env` file:
 
 ```env
 PORT=3000
-MONGO_URI=mongodb://127.0.0.1:27017/file-storage
+MONGO_URI=mongo-db-string-url
 
-SUPABASE_URL=your_supabase_project_url
+SUPABASE_KEY=your_supabase_project_url
 SUPABASE_KEY=your_supabase_anon_key
-SUPABASE_BUCKET=wecredit-assessment-uploads
+SUPABASE_BUCKET_NAME=your-bucket-name
 ```
 
 ---
